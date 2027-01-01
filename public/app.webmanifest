@@ -1,0 +1,12 @@
+{
+  "name": "Fieldmark Attendance",
+  "short_name": "Fieldmark",
+  "start_url": "./",
+  "display": "standalone",
+  "theme_color": "#134836",
+  "background_color": "#f4f6ef",
+  "icons": [
+    { "src": "192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

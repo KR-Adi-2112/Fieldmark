@@ -1,0 +1,402 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: auto;
+  max-width: 540px;
+  background: #f4f6ef;
+  color: #193e34;
+  font: 15px/1.48 system-ui;
+  padding: 18px 15px 110px;
+  overflow-wrap: anywhere;
+}
+header,
+.row,
+nav {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  justify-content: space-between;
+}
+header {
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  gap: 10px;
+}
+header img {
+  border-radius: 12px;
+}
+small,
+footer,
+aside {
+  font-size: 12px;
+  color: #50695e;
+  letter-spacing: 0.2px;
+  font-weight: 500;
+}
+header small {
+  margin-left: auto;
+}
+aside {
+  margin: 18px 0;
+  font-weight: 700;
+}
+section {
+  position: relative;
+  overflow: hidden;
+  background: #134836;
+  color: white;
+  border-radius: 24px;
+  padding: 22px;
+  font-size: 14px;
+}
+section:after {
+  content: "";
+  position: absolute;
+  right: -58px;
+  top: -55px;
+  width: 205px;
+  height: 180px;
+  border-radius: 90% 0;
+  background: repeating-radial-gradient(
+    ellipse at top right,
+    transparent 0 10px,
+    #b5e79444 11px 12px
+  );
+  transform: rotate(-15deg);
+}
+section small {
+  color: #d3e8db;
+  font-size: 14px;
+}
+b {
+  display: block;
+  color: #d5fa87;
+  font-size: 46px;
+  letter-spacing: -2px;
+}
+h2 {
+  letter-spacing: -1px;
+  margin: 22px 0 12px;
+}
+article,
+form {
+  background: white;
+  border: 1px solid #dfe5db;
+  padding: 16px;
+  border-radius: 19px;
+  margin: 10px 0;
+  box-shadow: 0 3px 8px #173a2405;
+}
+h3 {
+  margin: 4px 0 13px;
+  font-size: 18px;
+}
+button,
+select,
+input {
+  min-height: 44px;
+  border: 0;
+  border-radius: 11px;
+  padding: 6px 9px;
+  font: inherit;
+  font-size: 14px;
+  color: inherit;
+  background: #eef2eb;
+  min-width: 0;
+  max-width: 100%;
+  cursor: pointer;
+}
+button {
+  font-size: 13px;
+  font-weight: 650;
+  flex: 1;
+  padding: 5px;
+}
+article .row {
+  margin-bottom: 7px;
+}
+form input[list],
+form button {
+  width: 100%;
+  margin: 8px 0;
+}
+.Present,
+.active {
+  background: #166346;
+  color: white;
+}
+.Absent {
+  background: #ab4034;
+  color: white;
+}
+.Cancelled {
+  background: #526474;
+  color: white;
+}
+.link {
+  background: white;
+  text-decoration: underline;
+  min-height: 32px;
+}
+footer {
+  text-align: center;
+  margin-top: 24px;
+}
+nav {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  max-width: 540px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: white;
+  padding: 10px 7px calc(10px + env(safe-area-inset-bottom));
+  box-shadow: 0 -3px 22px #15332412;
+  gap: 2px;
+}
+nav button {
+  background: white;
+  font-size: 12px;
+}
+@media (max-width: 365px) {
+  button,
+  nav button,
+  select,
+  input {
+    font-size: 11px;
+    padding: 3px;
+  }
+  article,
+  form {
+    padding: 11px;
+  }
+}
+summary {
+  padding: 13px 0;
+  font-weight: 650;
+  cursor: pointer;
+}
+#extra input {
+  margin: 5px 0;
+}
+#picker select {
+  display: block;
+  width: 100%;
+  margin-top: 4px;
+}
+#picker small {
+  display: block;
+  margin-bottom: 8px;
+}
+.link {
+  min-height: 44px;
+}
+input,
+select {
+  font-size: 16px;
+}
+nav button {
+  font-size: 13px;
+}
+#notice:not(:empty),
+#stale:not([hidden]),
+.info {
+  padding: 8px 10px;
+  font-size: 14px;
+  background: #e4efd2;
+  border-radius: 10px;
+  margin: 8px 0;
+}
+#stale:not([hidden]) {
+  background: #fff2cb;
+  position: sticky;
+  top: 4px;
+  z-index: 2;
+}
+#offline {
+  display: block;
+  text-align: center;
+}
+nav {
+  z-index: 3;
+}
+[hidden] {
+  display: none !important;
+}
+:focus-visible {
+  outline: 3px solid #9a510c;
+  outline-offset: 2px;
+}
+#account summary,
+#auth summary {
+  font-weight: 700;
+}
+#account input,
+#auth input,
+#account select {
+  display: block;
+  margin: 5px 0;
+  width: 100%;
+}
+#account button,
+#auth button {
+  padding: 8px 12px;
+  margin: 5px 0;
+}
+#account code {
+  font-size: 14px;
+  display: block;
+  user-select: all;
+}
+button:disabled,
+input:disabled,
+select:disabled {
+  opacity: 0.65;
+  cursor: default;
+}
+#weekly .row {
+  flex-wrap: wrap;
+}
+#weekly .row > * {
+  flex: 1 1 auto;
+}
+#extra input[name="subject"] {
+  width: 100%;
+}
+@media (max-width: 365px) {
+  button,
+  nav button {
+    font-size: 12px;
+  }
+  input,
+  select {
+    font-size: 16px;
+  }
+}
+#stats b {
+  color: #166346;
+}
+
+/* Comfortable tap spacing, including narrow phone time controls. */
+#weekly,
+#published,
+#past,
+#desk form,
+#extra form,
+#desk .stack,
+.pair {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+}
+.pair {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+:is(#weekly, #published, #past, #desk form, #extra form) label:not(.toggle) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 5px;
+  font-size: 14px;
+  font-weight: 600;
+}
+:is(#weekly, #published, #past, #desk form, #extra form)
+  :is(input, select, button, textarea) {
+  width: 100%;
+  margin: 0;
+  min-width: 0;
+  font-weight: normal;
+}
+:is(#weekly, #published, #past, #desk form, #extra form) button {
+  font-weight: 650;
+}
+#extra form p {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+}
+#weekly input[type="time"] {
+  padding-inline: 5px;
+}
+.row {
+  gap: 10px;
+}
+nav {
+  display: grid;
+  grid-template-columns: 1fr 1.48fr 1.08fr 1fr 1.27fr 1.13fr;
+}
+nav button {
+  padding-inline: 1px;
+  font-size: clamp(11px, 3.2vw, 13px);
+}
+#past fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: 12px 0 2px;
+  border: 0;
+  border-top: 1px solid #dfe5db;
+}
+#past fieldset > div,
+#past fieldset > small,
+#past output:not(:empty),
+#past #dates button {
+  display: block;
+  margin: 10px 0;
+}
+#past fieldset > .pair {
+  display: grid;
+}
+#past fieldset > .row {
+  display: flex;
+}
+#past legend {
+  font-weight: 700;
+  padding: 0;
+  max-width: 100%;
+}
+#past output {
+  color: #13573c;
+  font-weight: 600;
+}
+#past .toggle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+}
+#past input[type="checkbox"] {
+  width: 22px;
+  min-height: 22px;
+  accent-color: #166346;
+}
+#past details .pair {
+  margin-bottom: 10px;
+}
+#past #source {
+  scroll-margin: 16px;
+}
+#desk textarea {
+  font: inherit;
+  resize: vertical;
+  min-height: 88px;
+  padding: 10px;
+  background: #eef2eb;
+  color: inherit;
+  border: 0;
+  border-radius: 10px;
+}
+#editor p button {
+  margin-right: 9px;
+}
+#desk details {
+  padding-block: 6px;
+}
+@media (max-width: 345px) {
+  #weekly .pair {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  #desk form {
+    padding: 10px;
+  }
+}

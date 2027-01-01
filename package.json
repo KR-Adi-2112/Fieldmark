@@ -1,0 +1,22 @@
+{
+  "name": "fieldmark",
+  "private": true,
+  "version": "2.1.0-rc.2",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node test.mjs && node week-test.mjs && node audit_source.mjs && node tests/data.mjs && node tests/past.mjs && node tests/db.cjs",
+    "seed": "node server/seed.mjs",
+    "mobile": "python mobile.py",
+    "integration": "python tests/online.py",
+    "regression": "python tests/audit_mobile.py",
+    "migration": "node server/upgrade.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2.121.0"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.6.4",
+    "esbuild": "0.28.2",
+    "prettier": "3.10.3"
+  }
+}
